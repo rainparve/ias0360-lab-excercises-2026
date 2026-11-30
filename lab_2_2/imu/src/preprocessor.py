@@ -7,7 +7,7 @@ from scipy.signal import butter, sosfilt
 
 
 COUNTS_PER_G = 16384.0
-SAMPLING_RATE_HZ = 2000.0
+SAMPLING_RATE_HZ = 100.0    # was 2000
 
 # Fixed label order: integer label i corresponds to CLASS_NAMES[i].
 CLASS_NAMES = ("negative", "ring", "slope", "wing")
@@ -425,7 +425,7 @@ def prepare_dataset(
     cutoff_hz=20.0,
     train_fraction=0.60,
     validation_fraction=0.20,
-    expected_duration_seconds=2.1,
+    expected_duration_seconds=2.0,
     sample_count_tolerance=0.05,
     seed=42,
 ):
